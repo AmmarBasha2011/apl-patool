@@ -1,0 +1,18 @@
+{
+  "name": "patool",
+  "version": "1.0.0",
+  "title": "مكتبة patool للغة APL",
+  "description": "التعامل مع الأرشيفات. كلمات عربية للغة APL تلف حزمة patoolib.",
+  "entry": "patool_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "patool"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "patool"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-patool"
+}
