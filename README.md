@@ -24,7 +24,7 @@ pip install patool
 
 ## الكلمات اللي بتضيفها
 
-**238 عنصراً عربياً** (الدوال: 233، الثوابت: 5).
+**235 عنصراً عربياً** (الدوال: 231، الثوابت: 4).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -69,8 +69,6 @@ pip install patool
 | `باتول_بروجرامس_بي_تارفيل_يكستراكت_تار` | `patoolib.programs.py_tarfile.extract_tar` | دالة |
 | `باتول_بروجرامس_بي_جزيب_إنشاء_جزيب` | `patoolib.programs.py_gzip.create_gzip` | دالة |
 | `باتول_بروجرامس_بي_جزيب_يكستراكت_جزيب` | `patoolib.programs.py_gzip.extract_gzip` | دالة |
-| `باتول_بروجرامس_بي_زستد_إنشاء_زستد` | `patoolib.programs.py_zstd.create_zstd` | دالة |
-| `باتول_بروجرامس_بي_زستد_يكستراكت_زستد` | `patoolib.programs.py_zstd.extract_zstd` | دالة |
 | `باتول_بروجرامس_بي_زيبفيل_إنشاء_اضمم` | `patoolib.programs.py_zipfile.create_zip` | دالة |
 | `باتول_بروجرامس_بي_زيبفيل_اكتب_ديريكتوري` | `patoolib.programs.py_zipfile.write_directory` | دالة |
 | `باتول_بروجرامس_بي_زيبفيل_قائمة_اضمم` | `patoolib.programs.py_zipfile.list_zip` | دالة |
@@ -263,6 +261,5 @@ pip install patool
 | `باتول_يكستراكت_ارتشيف` | `patoolib.extract_archive` | دالة |
 | `باتول_بروجرامس_بي_بز_2_READ_SIZE_BYTES` | `patoolib.programs.py_bz2.READ_SIZE_BYTES` | ثابت |
 | `باتول_بروجرامس_بي_جزيب_READ_SIZE_BYTES` | `patoolib.programs.py_gzip.READ_SIZE_BYTES` | ثابت |
-| `باتول_بروجرامس_بي_زستد_READ_SIZE_BYTES` | `patoolib.programs.py_zstd.READ_SIZE_BYTES` | ثابت |
 | `باتول_بروجرامس_بي_زيبفيل_READ_SIZE_BYTES` | `patoolib.programs.py_zipfile.READ_SIZE_BYTES` | ثابت |
 | `باتول_بروجرامس_بي_لزما_READ_SIZE_BYTES` | `patoolib.programs.py_lzma.READ_SIZE_BYTES` | ثابت |
